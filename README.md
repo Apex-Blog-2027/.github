@@ -11,7 +11,7 @@ Apex Blog 2027 - blogging, SEO and content creation tools - 2027 edition.
 
 ## Repositories
 - [Apex-Elementor-Pro-2027](https://github.com/Apex-Blog-2027/Apex-Elementor-Pro-2027)
-- [Apex-Ghost-2027](https://github.com/Apex-Blog-2027/Apex-Ghost-2027)
+- [Apex-Substack-Pro-2027](https://github.com/Apex-Blog-2027/Apex-Substack-Pro-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
